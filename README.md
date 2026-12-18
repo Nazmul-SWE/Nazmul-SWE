@@ -1,128 +1,87 @@
-<div align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/banner-dark.svg">
-    <img alt="Decorative software engineering banner" src="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/banner-light.svg" width="100%">
+    <img alt="Nazmul Mridha, Junior AI/ML Engineer. B.Sc. in Computer Science and Engineering, University of Asia Pacific." src="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/banner-light.svg" width="100%">
   </picture>
-</div>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://nazmul-swe.github.io/Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/links/portfolio-dark.svg"><img alt="Portfolio" height="34" src="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/links/portfolio-light.svg"></picture></a>
+  <a href="https://nazmul-swe.github.io/Portfolio/docs/Nazmul_Mridha_CV_AIML_Engineer.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/links/cv-dark.svg"><img alt="CV" height="34" src="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/links/cv-light.svg"></picture></a>
+  <a href="https://www.linkedin.com/in/nazmul-mridha-2545a6315"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/links/linkedin-dark.svg"><img alt="LinkedIn" height="34" src="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/links/linkedin-light.svg"></picture></a>
+  <a href="mailto:nazmulmridha680@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/links/email-dark.svg"><img alt="Email" height="34" src="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/links/email-light.svg"></picture></a>
+</p>
 
-# Hi, I'm Nazmul Mridha 👋
+I build machine learning systems and the software that puts them to use. My thesis team's fall detector runs as a web app that explains every decision, and my resume screener shows why a candidate scored the way they did.
 
-### Software Engineer · Python & Django · Applied Machine Learning
-
-I build practical software with a focus on clean backend systems, useful user experiences, and data-driven problem solving.
-
-<a href="https://nazmul-swe.github.io/Portfolio/"><img alt="Visit portfolio" src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/nazmul-mridha-2545a6315"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:nazmulmridha680@gmail.com"><img alt="Send an email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-
-</div>
-
-## About me
-
--  Studying **Computer Science & Engineering at the University of Asia Pacific**, graduating in November 2026
--  Building systems with **Python, Django, databases, and machine learning**
--  Extending **[Activity-Routed Ensemble](https://github.com/Nazmul-SWE/Activity-Routed-Ensemble-for-Fall-Detection-Severity-Estimation)** for fall detection and severity estimation
--  Exploring **computer vision, natural language processing, and FastAPI**
--  Open to collaborating on **[SpeechClarity](https://github.com/Nazmul-SWE/Articulation_Training_App)**, a gamified speech-clarity training app
--  Bengali native · English proficient
+- **Now:** Intern at Bangladesh Software Solution (BSS), since October 2026
+- **Open to:** Entry-level AI/ML engineer roles
+- **Based in:** Dhaka, Bangladesh. Bengali (native), English (proficient)
 
 ## Featured work
 
-### [FutureFinds GadgetHub](https://github.com/Nazmul-SWE/FutureFinds_GadgetHub)
+### [Activity-aware fall detection](https://github.com/Nazmul-SWE/Sisfall-activity-aware-fall-detection-software)
 
-An e-commerce platform for browsing, buying, and renting gadgets. It includes flash sales, pre-orders, day-based rentals, SSLCommerz sandbox checkout, and Selenium end-to-end tests.
+<a href="https://github.com/Nazmul-SWE/Sisfall-activity-aware-fall-detection-software"><img align="right" width="390" alt="The app reporting a detected fall, with the acceleration and rotation signals and the flagged windows" src="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/projects/fall-detection.png"></a>
 
-`Python` `Django` `Tailwind CSS` `SQLite` `Selenium`
+A web app that reads a wearable-sensor recording, recognizes what the person was doing, and flags movement that is abnormal *for that activity*. Every verdict comes with its evidence: a score for each window, heatmaps and a 3D view.
+
+- **Team:** B.Sc. thesis, three people
+- **My part:** the EfficientNetV2-S baseline, with 96.65% test accuracy on 15 activities (window-wise split), and the first PatchCore detectors. [Notebooks and results](https://github.com/rashed501772/har_signal_to_img_2026_spring/tree/main/SisFall-Model)
+
+`Python` `PyTorch` `FastAPI` `three.js`
+
+<br clear="both">
 
 ### [AI Resume Screening System](https://github.com/Nazmul-SWE/AI_Resume_Screening_System)
 
-An NLP-based screening tool that combines text similarity, classification, and career-trajectory scoring into an interpretable fit score. The Streamlit interface supports screening, ranking, and candidate comparison.
+<a href="https://github.com/Nazmul-SWE/AI_Resume_Screening_System"><img align="right" width="390" alt="The resume screener showing a score breakdown, matched skills and skill gaps" src="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/projects/resume-screening.png"></a>
 
-`Python` `scikit-learn` `pandas` `Streamlit` `pypdf`
+Scores a resume against a job description, then shows the reasons: text similarity, skill coverage, how recent the experience is, and which required skills are missing.
 
-### [HAR: Signal to Image](https://github.com/rashed501772/har_signal_to_img_2026_spring)
+- **Takes:** pasted text, PDFs, or a ZIP of resumes
+- **Gives:** a fit score, a ranked list, and side-by-side comparison of up to four candidates
 
-A human-activity-recognition project that transforms SisFall wearable-sensor windows into time-frequency mosaic images and classifies activities with EfficientNetV2-S. Fall-severity anomaly detection is the next step.
+`Python` `scikit-learn` `pandas` `Streamlit`
 
-`Python` `PyTorch` `scikit-learn` `PyWavelets`
+<br clear="both">
 
-<details>
-<summary><strong>More projects</strong></summary>
+### [FutureFinds GadgetHub](https://github.com/Nazmul-SWE/FutureFinds_GadgetHub)
 
-- [PeerLink](https://github.com/Nazmul-SWE/Peer-To-Peer-Network-Blockchain) — serverless peer-to-peer chat and file sharing with Python, TCP, and Tkinter
-- [Car Sales System](https://github.com/Nazmul-SWE/Car_Sales_System_Project) — Java-based sales management application
-- [Password Strength Checker](https://github.com/Nazmul-SWE/Password-Strength-Checker) — C utility for evaluating password strength
-- [Browse all repositories →](https://github.com/Nazmul-SWE?tab=repositories)
+<a href="https://github.com/Nazmul-SWE/FutureFinds_GadgetHub"><img align="right" width="390" alt="The GadgetHub rental page, with a drone and cameras priced per day" src="https://raw.githubusercontent.com/Nazmul-SWE/Nazmul-SWE/main/assets/projects/gadgethub.png"></a>
 
+An online gadget store where customers can buy, pre-order or rent by the day, with flash sales and SSLCommerz sandbox checkout.
 
+- **Team:** five people
+- **My part:** the ordering and rental system, the responsive storefront pages, and the Selenium tests
 
-</details>
+`Python` `Django` `Tailwind CSS` `SQLite` `Selenium`
+
+<br clear="both">
+
+### Also built
+
+- [SHOP.CO storefront](https://github.com/Nazmul-SWE/E-Commerce-clothing-Website-Design): a responsive clothing store in Bootstrap 5 and Sass. [Live demo](https://e-commerce-clothing-website-design.vercel.app)
+- [PeerLink](https://github.com/Nazmul-SWE/Peer-To-Peer-Network-Blockchain): serverless peer-to-peer chat and file transfer over TCP, in pure Python
+- [8-bit accumulator CPU](https://github.com/Nazmul-SWE/Mini-8bit-accumulator-cpu): a small processor in VHDL, with a self-checking testbench for every module
 
 ## Technical toolkit
 
-<p>
-  <strong>Languages</strong><br>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black">
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-</p>
+| Area | What I use |
+|:---|:---|
+| **Languages** | Python, JavaScript, Java, C++, C, SQL |
+| **Machine learning** | PyTorch, scikit-learn, pandas, NumPy, PyWavelets |
+| **Web** | Django, Streamlit, Tailwind CSS, Bootstrap, Sass |
+| **Data and tools** | MySQL, SQLite, Git, Selenium |
+| **Learning now** | FastAPI, and JavaScript in more depth |
 
-<p>
-  <strong>Web & data</strong><br>
-  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-</p>
+## Background
 
-<p>
-  <strong>Engineering foundations</strong><br>
-  Data Structures & Algorithms · Object-Oriented Programming · Database Design · TCP/IP Networking · Deep Learning · Natural Language Processing
-</p>
+- **Education:** B.Sc. in Computer Science & Engineering, University of Asia Pacific, class of 2026. Vice Chancellor's Honor List three times, Dean's Honor List once
+- **Leadership:** President of the university's Software & Hardware Club (Spring 2026), and organizer of three hackathons: InnovateX 2025, DevFusion and HackApex 2026
 
-## GitHub at a glance
+Hiring, or have a project in mind? [Email me](mailto:nazmulmridha680@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/nazmul-mridha-2545a6315).
 
-<div align="center">
-  <img alt="Public repositories" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FNazmul-SWE%2FNazmul-SWE%2Fmain%2Fassets%2Frepos.json&style=for-the-badge&logo=github&logoColor=white">
-  <img alt="Followers" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FNazmul-SWE%2FNazmul-SWE%2Fmain%2Fassets%2Ffollowers.json&style=for-the-badge&logo=github&logoColor=white">
-  <img alt="Following" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FNazmul-SWE%2FNazmul-SWE%2Fmain%2Fassets%2Ffollowing.json&style=for-the-badge&logo=github&logoColor=white">
-</div>
+<sub><!-- counts:start -->292 public commits · 41 public repositories<!-- counts:end --></sub>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Nazmul-SWE&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github">
-    <img alt="GitHub statistics for Nazmul-SWE" src="https://github-readme-stats.vercel.app/api?username=Nazmul-SWE&show_icons=true&theme=default&hide_border=true&rank_icon=github" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nazmul-SWE&layout=compact&theme=github_dark&hide_border=true">
-    <img alt="Most used programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nazmul-SWE&layout=compact&theme=default&hide_border=true" width="49%">
-  </picture>
-</div>
-
-## Let's connect
-
-I'm always happy to talk about software engineering, backend development, machine learning, or interesting project ideas.
-
-**[Portfolio](https://nazmul-swe.github.io/Portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/nazmul-mridha-2545a6315)** · **[Email me](mailto:nazmulmridha680@gmail.com)**
-
-<p align="center">
-  <sub>Thanks for stopping by — feel free to explore my repositories.</sub>
-</p>
-
-<!--
-Setup: this README loads its banner from assets/banner-light.svg and assets/banner-dark.svg
-in this same repository (branch "main"). Both files must be committed for the banner to show.
-The Repositories / Followers / Following badges read assets/repos.json, followers.json, and
-following.json, which the workflow .github/workflows/profile-counts.yml refreshes every 6 hours.
-Run it once from the Actions tab (Run workflow) to refresh the numbers immediately.
-
-Troubleshooting: GitHub stats cards and the profile-count badges are third-party images. A broken
-image means the service is down or rate-limited, not that the profile is empty.
--->
+<!-- The line above is refreshed every Monday by .github/workflows/profile-counts.yml -->
