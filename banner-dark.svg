@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="t">
+  <title id="t">Nazmul Mridha, Junior AI/ML Engineer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#112240"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#bc8cff"/>
+    </linearGradient>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="560" y1="0" x2="900" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="soft"><rect x="560" width="440" height="220" fill="url(#fade)"/></mask>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.3" fill="#58a6ff" opacity=".24"/>
+    </pattern>
+    <clipPath id="card"><rect width="1000" height="220" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="220" fill="url(#bg)"/>
+    <rect x="560" width="440" height="220" fill="url(#dots)" mask="url(#soft)"/>
+    <rect width="7" height="220" fill="url(#accent)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="219" rx="13.5" fill="none" stroke="#30363d"/>
+
+  <!-- Name: Space Grotesk Bold, drawn as outlines -->
+  <path d="M56.4 97V50.8H72.9L82.1 91.1H83.3V50.8H91.9V97H75.3L66.1 56.7H64.9V97ZM109.4 97.9Q105.9 97.9 103.1 96.7Q100.4 95.5 98.7 93.1Q97.1 90.8 97.1 87.4Q97.1 84.1 98.7 81.8Q100.4 79.5 103.2 78.4Q106.1 77.2 109.8 77.2H118.8V75.4Q118.8 73 117.3 71.6Q115.9 70.1 112.7 70.1Q109.6 70.1 108.1 71.5Q106.6 72.9 106.1 75.2L98.4 72.6Q99.2 70.1 101 68Q102.7 65.9 105.7 64.6Q108.6 63.3 112.8 63.3Q119.3 63.3 123.1 66.6Q126.8 69.8 126.8 75.9V88.2Q126.8 90.1 128.7 90.1H131.3V97H125.8Q123.3 97 121.7 95.8Q120.2 94.6 120.2 92.6V92.6H118.9Q118.6 93.4 117.7 94.7Q116.8 95.9 114.8 96.9Q112.8 97.9 109.4 97.9ZM110.9 91.2Q114.4 91.2 116.6 89.2Q118.8 87.3 118.8 84.1V83.4H110.4Q108.1 83.4 106.8 84.4Q105.4 85.4 105.4 87.2Q105.4 88.9 106.8 90.1Q108.2 91.2 110.9 91.2ZM134.6 97V87.1L152.6 72.2V71.1H135.3V64.3H161.7V74.2L143.7 89.1V90.1H162.2V97ZM168.4 97V64.3H176.6V67.8H177.7Q178.6 66.2 180.6 65Q182.6 63.7 185.8 63.7Q189.3 63.7 191.4 65.1Q193.5 66.4 194.6 68.6H195.8Q197 66.5 199 65.1Q201 63.7 204.8 63.7Q207.8 63.7 210.3 65Q212.8 66.3 214.3 68.9Q215.8 71.5 215.8 75.5V97H207.4V76.1Q207.4 73.4 206.1 72Q204.7 70.7 202.2 70.7Q199.3 70.7 197.8 72.5Q196.2 74.3 196.2 77.7V97H187.9V76.1Q187.9 73.4 186.5 72Q185.1 70.7 182.6 70.7Q179.8 70.7 178.2 72.5Q176.7 74.3 176.7 77.7V97ZM235.6 97.5Q231.8 97.5 228.9 95.8Q226 94 224.5 90.9Q222.9 87.8 222.9 83.8V64.3H231.2V83.1Q231.2 86.8 233 88.7Q234.8 90.5 238.2 90.5Q242 90.5 244.1 88Q246.2 85.5 246.2 80.9V64.3H254.6V97H246.4V92.7H245.2Q244.4 94.4 242.2 95.9Q240 97.5 235.6 97.5ZM262.2 97V50.8H270.5V97ZM293.1 97V50.8H309.2L317.2 91.1H318.4L326.4 50.8H342.6V97H334.1V57.2H332.9L325 97H310.6L302.7 57.2H301.5V97ZM349.9 97V64.3H358.1V68H359.3Q360 66 361.7 65.1Q363.4 64.1 365.6 64.1H369.6V71.5H365.5Q362.3 71.5 360.3 73.2Q358.2 74.9 358.2 78.4V97ZM374.5 97V64.3H382.8V97ZM378.6 60.4Q376.4 60.4 374.8 59Q373.3 57.5 373.3 55.2Q373.3 52.8 374.8 51.3Q376.4 49.9 378.6 49.9Q380.9 49.9 382.5 51.3Q384 52.8 384 55.2Q384 57.5 382.5 59Q380.9 60.4 378.6 60.4ZM403.6 97.9Q399.7 97.9 396.3 96Q392.9 94 390.9 90.3Q388.8 86.5 388.8 81.2V80.1Q388.8 74.8 390.9 71Q392.9 67.2 396.3 65.3Q399.7 63.3 403.6 63.3Q406.6 63.3 408.6 64Q410.6 64.7 411.9 65.8Q413.1 66.8 413.8 68H415V50.8H423.3V97H415.1V93H413.9Q412.8 94.9 410.5 96.4Q408.1 97.9 403.6 97.9ZM406.1 90.7Q410 90.7 412.5 88.2Q415.1 85.7 415.1 81V80.3Q415.1 75.5 412.6 73.1Q410 70.6 406.1 70.6Q402.3 70.6 399.7 73.1Q397.2 75.5 397.2 80.3V81Q397.2 85.7 399.7 88.2Q402.3 90.7 406.1 90.7ZM430.9 97V50.8H439.2V68.3H440.4Q441 67.2 442.1 66.2Q443.2 65.1 445.1 64.4Q447 63.7 449.9 63.7Q453.7 63.7 456.6 65.5Q459.4 67.2 461 70.3Q462.6 73.4 462.6 77.5V97H454.3V78.1Q454.3 74.4 452.5 72.6Q450.7 70.7 447.3 70.7Q443.5 70.7 441.4 73.3Q439.2 75.8 439.2 80.4V97ZM480.1 97.9Q476.7 97.9 473.9 96.7Q471.1 95.5 469.5 93.1Q467.9 90.8 467.9 87.4Q467.9 84.1 469.5 81.8Q471.1 79.5 474 78.4Q476.8 77.2 480.5 77.2H489.5V75.4Q489.5 73 488.1 71.6Q486.6 70.1 483.4 70.1Q480.3 70.1 478.8 71.5Q477.3 72.9 476.8 75.2L469.2 72.6Q470 70.1 471.7 68Q473.5 65.9 476.4 64.6Q479.4 63.3 483.6 63.3Q490 63.3 493.8 66.6Q497.6 69.8 497.6 75.9V88.2Q497.6 90.1 499.4 90.1H502.1V97H496.5Q494.1 97 492.5 95.8Q490.9 94.6 490.9 92.6V92.6H489.7Q489.4 93.4 488.5 94.7Q487.5 95.9 485.6 96.9Q483.6 97.9 480.1 97.9ZM481.6 91.2Q485.1 91.2 487.3 89.2Q489.5 87.3 489.5 84.1V83.4H481.1Q478.8 83.4 477.5 84.4Q476.2 85.4 476.2 87.2Q476.2 88.9 477.6 90.1Q479 91.2 481.6 91.2Z" fill="#f0f6fc"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="141" font-size="26" font-weight="600" fill="#58a6ff">Junior AI/ML Engineer</text>
+    <text x="56" y="172" font-size="16.5" fill="#9aa4b0">B.Sc. in Computer Science &amp; Engineering, University of Asia Pacific</text>
+    <rect x="700" y="70" width="152" height="34" rx="17" fill="#10233f" stroke="#388bfd" stroke-opacity="0.5"/>
+    <text x="776" y="92" font-size="14.5" font-weight="600" fill="#58a6ff" text-anchor="middle">Machine Learning</text>
+    <rect x="862" y="70" width="82" height="34" rx="17" fill="#10233f" stroke="#388bfd" stroke-opacity="0.5"/>
+    <text x="903" y="92" font-size="14.5" font-weight="600" fill="#58a6ff" text-anchor="middle">NLP</text>
+    <rect x="700" y="118" width="152" height="34" rx="17" fill="#10233f" stroke="#388bfd" stroke-opacity="0.5"/>
+    <text x="776" y="140" font-size="14.5" font-weight="600" fill="#58a6ff" text-anchor="middle">Computer Vision</text>
+    <rect x="862" y="118" width="82" height="34" rx="17" fill="#10233f" stroke="#388bfd" stroke-opacity="0.5"/>
+    <text x="903" y="140" font-size="14.5" font-weight="600" fill="#58a6ff" text-anchor="middle">Django</text>
+  </g>
+</svg>

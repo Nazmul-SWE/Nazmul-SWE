@@ -67,13 +67,13 @@ An online gadget store where customers can buy, pre-order or rent by the day, wi
 
 ## Technical toolkit
 
-| Area | What I use |
-|:---|:---|
-| **Languages** | Python, JavaScript, Java, C++, C, SQL |
-| **Machine learning** | PyTorch, scikit-learn, pandas, NumPy, PyWavelets |
-| **Web** | Django, Streamlit, Tailwind CSS, Bootstrap, Sass |
-| **Data and tools** | MySQL, SQLite, Git, Selenium |
-| **Learning now** | FastAPI, and JavaScript in more depth |
+| Area | Tools | Where I used them |
+|:---|:---|:---|
+| **Machine learning** | PyTorch, scikit-learn, pandas, NumPy, PyWavelets | Fall detection, resume screening |
+| **Web** | Django, FastAPI, Streamlit, Tailwind CSS, Bootstrap, Sass | GadgetHub, fall detection app, SHOP.CO |
+| **Data** | MySQL, SQLite | GadgetHub, train management database |
+| **Testing and tools** | Git, Selenium | GadgetHub checkout and login tests |
+| **Languages** | Python, JavaScript, Java, C++, C, SQL | Python in all three featured projects |
 
 ## Background
 
@@ -81,7 +81,3 @@ An online gadget store where customers can buy, pre-order or rent by the day, wi
 - **Leadership:** President of the university's Software & Hardware Club (Spring 2026), and organizer of three hackathons: InnovateX 2025, DevFusion and HackApex 2026
 
 Hiring, or have a project in mind? [Email me](mailto:nazmulmridha680@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/nazmul-mridha-2545a6315).
-
-<sub><!-- counts:start -->292 public commits · 41 public repositories<!-- counts:end --></sub>
-
-<!-- The line above is refreshed every Monday by .github/workflows/profile-counts.yml -->
